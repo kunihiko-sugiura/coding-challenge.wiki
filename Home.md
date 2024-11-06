@@ -3,9 +3,9 @@
 [詳細ロジック](https://www.tepco.co.jp/ep/private/plan2/chargelist04.html#sec03)
 
 ### 従量料金の計算ロジック
-- 東京電力エナジーパートナー
+- [東京電力エナジーパートナー](https://www.tepco.co.jp/ep/private/plan/old01.html)
 
-https://www.tepco.co.jp/ep/private/plan/old01.html
+
 
 - 東京ガス
 
